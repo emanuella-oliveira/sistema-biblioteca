@@ -25,7 +25,7 @@ try:
         valores = ('O Pequeno Príncipe', '978-85-01-07228-5', 1943, 4, None, 1, 1)
         cursor.execute(sql_inserir, valores)
         conexao.commit()
-        print(f"📖 Livro inserido! Linhas afetadas: {cursor.rowcount}")
+        print(f" Livro inserido! Linhas afetadas: {cursor.rowcount}")
 
         # =============================================
         # CONSULTAR LIVROS DISPONÍVEIS (usando VIEW)
