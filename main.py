@@ -30,7 +30,7 @@ try:
         # =============================================
         # CONSULTAR LIVROS DISPONÍVEIS (usando VIEW)
         # =============================================
-        print("\n📚 Livros Disponíveis:")
+        print("\n Livros Disponíveis:")
         print("-" * 60)
         cursor.execute("SELECT * FROM vw_livros_disponiveis")
         resultados = cursor.fetchall()
